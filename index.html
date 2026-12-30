@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f3d2e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Apprendre la sourate At-Takāthur - écouter, répéter, mémoriser.">
+  <title>At-Takāthur — سورة التكاثر</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/quran.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+  <header class="hero">
+    <p class="hero-top">Sourate 102</p>
+    <h1 class="hero-title" id="surah-title-ar">سورة التكاثر</h1>
+    <p class="hero-name" id="surah-name">At-Takāthur (La course aux richesses)</p>
+    <p class="basmala" id="basmala">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Contrôles">
+      <div class="controls-row">
+        <button type="button" class="btn btn-primary" id="btn-play-all" aria-pressed="false">
+          <span class="btn-icon" aria-hidden="true">▶</span>
+          <span class="btn-label">Toute la sourate</span>
+        </button>
+        <button type="button" class="btn btn-secondary" id="btn-stop" disabled>
+          <span class="btn-icon" aria-hidden="true">■</span>
+          <span class="btn-label">Arrêter</span>
+        </button>
+      </div>
+      <div class="controls-row controls-row-size">
+        <span class="size-label">Taille du texte</span>
+        <div class="size-buttons">
+          <button type="button" class="btn btn-round" id="btn-smaller" aria-label="Réduire la taille du texte arabe">A−</button>
+          <button type="button" class="btn btn-round" id="btn-bigger" aria-label="Agrandir la taille du texte arabe">A+</button>
+        </div>
+        <button type="button" class="btn btn-theme" id="btn-theme" aria-pressed="false">Mode nuit</button>
+      </div>
+      <div class="controls-row controls-row-reciter">
+        <label class="size-label" for="reciter">Récitateur</label>
+        <select id="reciter" class="reciter-select">
+          <option value="alafasy">Mishary Alafasy</option>
+          <option value="husary">Mahmoud Khalil Al-Husary</option>
+          <option value="abdul_basit">Abdul Basit (Murattal)</option>
+          <option value="minshawy">Mohamed Siddiq Al-Minshawy</option>
+        </select>
+      </div>
+      <p class="hint" id="hint">Touchez un verset pour l'écouter une fois. Utilisez « Répéter en boucle » pour l'apprendre.</p>
+    </section>
+
+    <section class="verses" id="verses" aria-label="Versets">
+      <!-- Versets générés par app.js -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-ar">صَدَقَ ٱللَّهُ ٱلْعَظِيمُ</p>
+    <p class="footer-fr">Pour apprendre à ton rythme, avec le cœur.</p>
+    <p class="footer-brand">The incontestable</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
